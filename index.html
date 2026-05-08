@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGMS Engenharia - Serviços e NRs</title>
+    <style>
+        :root {
+            --bg-dark: #0f1215;
+            --agms-blue: #00acc1;
+            --text-silver: #d1d5d8;
+            --metal-gradient: linear-gradient(145deg, #2c3136, #1a1e22);
+            --silver-gradient: linear-gradient(90deg, #b0b5b9 0%, #e0e2e4 50%, #b0b5b9 100%);
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            background-color: #000;
+            color: white;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px;
+            background: var(--metal-gradient);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 40px 80px rgba(0,0,0,0.9);
+            border: 1px solid #333;
+        }
+
+        .header {
+            padding: 25px 15px;
+            text-align: center;
+            border-bottom: 2px solid var(--agms-blue);
+        }
+
+        .logo-text { font-size: 2.8rem; font-weight: 800; margin: 0; letter-spacing: -2px; line-height: 1; }
+        .logo-sub { color: var(--agms-blue); font-weight: bold; letter-spacing: 5px; font-size: 0.8rem; text-transform: uppercase; }
+
+        /* Grade de Serviços Expandida */
+        .section-title {
+            font-size: 0.8rem;
+            color: var(--agms-blue);
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 15px 0 10px;
+            font-weight: bold;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            padding: 0 15px 15px;
+        }
+
+        .service-item {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(0,172,193,0.15);
+            border-radius: 8px;
+            padding: 10px;
+            text-align: left;
+        }
+
+        .service-title { color: var(--agms-blue); font-size: 0.75rem; font-weight: bold; margin-bottom: 3px; display: flex; align-items: center; }
+        .service-desc { font-size: 0.6rem; color: var(--text-silver); line-height: 1.2; }
+
+        /* Contatos Compactos (Lado a Lado) */
+        .contacts-flex {
+            display: flex;
+            gap: 10px;
+            padding: 0 15px 20px;
+        }
+
+        .contact-card-small {
+            flex: 1;
+            background: var(--silver-gradient);
+            border-radius: 10px;
+            padding: 10px;
+            color: #2c3136;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .c-name { font-size: 0.9rem; font-weight: bold; margin-bottom: 2px; }
+        .c-crea { font-size: 0.55rem; font-weight: bold; background: #2c3136; color: white; padding: 1px 4px; border-radius: 3px; }
+        
+        .c-actions {
+            margin-top: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .btn-small {
+            padding: 8px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.65rem;
+            text-align: center;
+        }
+        .btn-wa-s { background: #128c7e; color: white; }
+        .btn-tel-s { border: 1px solid #2c3136; color: #2c3136; }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 0.55rem;
+            color: #555;
+            background: #080a0c;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="logo-text">AGMS</div>
+        <div class="logo-sub">ENGENHARIA</div>
+    </div>
+
+    <!-- SEÇÃO DE SERVIÇOS TÉCNICOS -->
+    <div class="section-title">Soluções em Engenharia</div>
+    <div class="services-grid">
+        <div class="service-item">
+            <div class="service-title">⚡ NR-12</div>
+            <div class="service-desc">Laudos, inventários e adequação de máquinas.</div>
+        </div>
+        <div class="service-item">
+            <div class="service-title">🏗️ ESTRUTURAS</div>
+            <div class="service-desc">Cálculo estrutural e projetos metálicos/concreto.</div>
+        </div>
+        <div class="service-item">
+            <div class="service-title">📜 ART</div>
+            <div class="service-desc">Emissão de Responsabilidade Técnica para serviços.</div>
+        </div>
+        <div class="service-item">
+            <div class="service-title">🛡️ LINHA DE VIDA</div>
+            <div class="service-desc">Projeto e inspeção de sistemas de ancoragem.</div>
+        </div>
+        <div class="service-item">
+            <div class="service-title">🔧 MECÂNICA</div>
+            <div class="service-desc">Inspeção de equipamentos e sistemas térmicos.</div>
+        </div>
+        <div class="service-item">
+            <div class="service-title">📋 INSPEÇÕES</div>
+            <div class="service-desc">PMOC, vasos de pressão (NR-13) e máquinas.</div>
+        </div>
+    </div>
+
+    <!-- SEÇÃO DE TREINAMENTOS NR -->
+    <div class="section-title">Treinamentos Operacionais</div>
+    <div class="services-grid">
+        <div class="service-item">
+            <div class="service-title">🎓 NR-35</div>
+            <div class="service-desc">Trabalho em Altura: Teórico e Prático.</div>
+        </div>
+        <div class="service-item">
+            <div class="service-title">🎓 NR-33</div>
+            <div class="service-desc">Espaço Confinado: Vigias e Trabalhadores.</div>
+        </div>
+        <div class="service-item">
+            <div class="service-title">🎓 NR-11</div>
+            <div class="service-desc">Operação de Empilhadeira e Guindaste.</div>
+        </div>
+        <div class="service-item">
+            <div class="service-title">🎓 NR-18</div>
+            <div class="service-desc">Segurança na Indústria da Construção.</div>
+        </div>
+    </div>
+
+    <!-- CONTATOS LADO A LADO -->
+    <div class="section-title">Falar com um Engenheiro</div>
+    <div class="contacts-flex">
+        <!-- ALEX -->
+        <div class="contact-card-small">
+            <div>
+                <div class="c-name">Alex G.</div>
+                <div class="c-crea">CREA 142275433-2</div>
+            </div>
+            <div class="c-actions">
+                <a href="https://wa.me/5535999566203" class="btn-small btn-wa-s">WhatsApp</a>
+                <a href="tel:+5535999566203" class="btn-small btn-tel-s">Ligar</a>
+            </div>
+        </div>
+
+        <!-- MÁRIO -->
+        <div class="contact-card-small">
+            <div>
+                <div class="c-name">Mário S.</div>
+                <div class="c-crea">CREA 142275433-2</div>
+            </div>
+            <div class="c-actions">
+                <a href="https://wa.me/5535988789892" class="btn-small btn-wa-s">WhatsApp</a>
+                <a href="tel:+5535988789892" class="btn-small btn-tel-s">Ligar</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        AGMS ENGENHARIA &copy; 2026 | Soluções para um Futuro Seguro
+    </footer>
+</div>
+
+</body>
+</html>
